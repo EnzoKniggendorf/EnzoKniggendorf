@@ -43,3 +43,6 @@ jobs:
           plugin_languages: yes
           plugin_languages_details: bytes-size, percentage
           plugin_languages_limit: 8
+          repositories_affiliations: owner, collaborator, organization_member
+          plugin_languages_skipped: forms
+          plugin_languages_ignored: typescript, c, c++, cmake, makefile, swift, objective-c, kotlin, purebasic, powershell, shell
