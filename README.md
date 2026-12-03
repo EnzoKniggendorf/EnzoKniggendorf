@@ -8,7 +8,7 @@
 
 ## 💻 Sobre mim
 
-Desenvolvedor back-end com experiência em **Python**, **Node.js/TypeScript** e **PHP**, além de vivência em manutenção e desenvolvimento de sistemas internos. Conhecimento em bancos de dados relacionais e NoSQL (**PostgreSQL/Supabase, MySQL, MongoDB**) e em práticas de versionamento com Git. Atuação também em suporte técnico e infraestrutura de TI em ambientes Windows e Linux. Perfil proativo, organizado e orientado a resultados, com interesse em aplicar boas práticas de desenvolvimento e metodologias ágeis para entregar soluções eficientes.
+Desenvolvedor back-end com experiência em **Python**, **Node.js** e **PHP**, além de vivência em manutenção e desenvolvimento de sistemas internos. Conhecimento em bancos de dados relacionais e NoSQL (**PostgreSQL/Supabase, MySQL, MongoDB**) e em práticas de versionamento com Git. Atuação também em suporte técnico e infraestrutura de TI em ambientes Windows e Linux. Perfil proativo, organizado e orientado a resultados, com interesse em aplicar boas práticas de desenvolvimento e metodologias ágeis para entregar soluções eficientes.
 
 <br>
 
@@ -31,23 +31,13 @@ Desenvolvedor back-end com experiência em **Python**, **Node.js/TypeScript** e 
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=html,css,js,ts,nodejs,express,react,nextjs,py,flask,php,dart,flutter&perline=13" alt="Linguagens e frameworks" />
+    <img src="https://skillicons.dev/icons?i=html,css,js,nodejs,express,react,nextjs,py,flask,php,dart,flutter&perline=12" alt="Linguagens e frameworks" />
     <br>
     <img src="https://skillicons.dev/icons?i=postgres,supabase,mysql,mongodb&perline=11" alt="Bancos de dados" /><img src="assets/icons/sqlserver.svg" alt="SQL Server" />
     <br>
     <img src="https://skillicons.dev/icons?i=azure,aws,docker,git,github,bitbucket,npm&perline=11" alt="Cloud e DevOps" /><img src="assets/icons/datadog.svg" alt="Datadog" />
     <br>
     <img src="https://skillicons.dev/icons?i=vscode,phpstorm,postman,figma,notion,obsidian,discord&perline=11" alt="Ferramentas" />
-  </a>
-</p>
-
-<br>
-
-<h2 align="center">📚 Tecnologias que vou Aprender!</h2>
-
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=c,cs,java" alt="C, C# e Java" />
   </a>
 </p>
 
