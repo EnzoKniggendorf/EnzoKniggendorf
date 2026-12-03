@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=25&pause=1000&color=00CFFF&center=true&vCenter=true&width=520&lines=%F0%9F%91%8B+Ol%C3%A1%2C+sou+Enzo+Kniggendorf!;Desenvolvedor+Back-end;Python+%C2%B7+Node.js+%C2%B7+PHP;Arch+Linux+user+%F0%9F%90%A7" alt="Olá, sou Enzo Kniggendorf!">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=25&pause=1000&color=00CFFF&center=true&vCenter=true&width=520&lines=%F0%9F%91%8B+Ol%C3%A1%2C+sou+Enzo+Kniggendorf!;Desenvolvedor+Back-end;Node.js+%C2%B7+PHP+%C2%B7+Python;Arch+Linux+user+%F0%9F%90%A7" alt="Olá, sou Enzo Kniggendorf!">
   </a>
 </p>
 
