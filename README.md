@@ -36,18 +36,20 @@ Desenvolvedor **Node.js** formado em **Análise e Desenvolvimento de Sistemas** 
 
 <h2 align="center">🛠️ Tecnologias & Ferramentas</h2>
 
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=html,css,js,md,nodejs,express,react,nextjs,php,dart,flutter&perline=11" alt="Web e mobile" />
-    <br>
-    <img src="https://skillicons.dev/icons?i=py,django,fastapi,flask&perline=11" alt="Python" /><img src="assets/icons/pandas.svg" alt="Pandas" />
-    <br>
-    <img src="https://skillicons.dev/icons?i=postgres,supabase,mysql,mongodb,redis,elasticsearch&perline=11" alt="Bancos de dados" /><img src="assets/icons/sqlserver.svg" alt="SQL Server" />
-    <br>
-    <img src="https://skillicons.dev/icons?i=azure,aws,docker,git,github,bitbucket,npm&perline=11" alt="Cloud e DevOps" /><img src="assets/icons/datadog.svg" alt="Datadog" />
-    <br>
-    <img src="https://skillicons.dev/icons?i=vscode,phpstorm,postman,figma,notion,obsidian,discord&perline=11" alt="Ferramentas" />
-  </a>
+<p align="center"><sub><b>Back-end</b></sub><br>
+  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=nodejs,js,express,php,py,django,fastapi,flask&perline=12" alt="Back-end" /></a><img src="assets/icons/pandas.svg" alt="Pandas" />
+</p>
+<p align="center"><sub><b>Bancos de dados</b></sub><br>
+  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,elasticsearch,supabase&perline=12" alt="Bancos de dados" /></a><img src="assets/icons/sqlserver.svg" alt="SQL Server" />
+</p>
+<p align="center"><sub><b>Cloud & DevOps</b></sub><br>
+  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=aws,azure,docker,git,github,bitbucket&perline=12" alt="Cloud & DevOps" /></a><img src="assets/icons/datadog.svg" alt="Datadog" />
+</p>
+<p align="center"><sub><b>Front-end & Mobile</b></sub><br>
+  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=react,nextjs,html,css,dart,flutter&perline=12" alt="Front-end & Mobile" /></a>
+</p>
+<p align="center"><sub><b>Ferramentas</b></sub><br>
+  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=postman,vscode,phpstorm,npm,md,obsidian,notion,figma,discord&perline=12" alt="Ferramentas" /></a>
 </p>
 
 <br>
