@@ -8,7 +8,14 @@
 
 ## 💻 Sobre mim
 
-Desenvolvedor back-end com experiência em **Python**, **Node.js** e **PHP**, além de vivência em manutenção e desenvolvimento de sistemas internos. Conhecimento em bancos de dados relacionais e NoSQL (**PostgreSQL/Supabase, MySQL, MongoDB**) e em práticas de versionamento com Git. Atuação também em suporte técnico e infraestrutura de TI em ambientes Windows e Linux. Perfil proativo, organizado e orientado a resultados, com interesse em aplicar boas práticas de desenvolvimento e metodologias ágeis para entregar soluções eficientes.
+Desenvolvedor **Node.js** formado em **Análise e Desenvolvimento de Sistemas** pela UNISO, com experiência em desenvolvimento back-end, sustentação de sistemas e infraestrutura de TI.
+
+- 💼 **Analista Desenvolvedor Júnior na Vertem**, no time de Onboarding do marketplace: campanhas e catálogos, parametrização de fornecedores e markup, cadastro de parceiros e ofertas e gestão de usuários no **AWS Cognito**.
+- 🐘 Fui estagiário de back-end na **VP Sistemas**, desenvolvendo e mantendo módulos de ERP em **PHP** com foco na integridade do banco de dados.
+- 🖥️ Comecei em infraestrutura como estagiário de TI na **Prefeitura de Tapiraí**: suporte técnico, rede, padronização de instalações por imagem e laboratórios municipais.
+- 🧰 No dia a dia: Node.js, React, SQL, MongoDB, AWS (S3, Cognito), Azure DevOps, Datadog e Postman, com Scrum e Kanban.
+- 🤖 Uso IA generativa no fluxo de trabalho: LLMs, engenharia de prompt e Claude Code.
+- 🏆 Participei do **Hackathon Tapiraí 2025** (Inova Sorocaba) com o EcoTap, app de turismo local com QR Codes e pontos para o comércio da cidade.
 
 <br>
 
