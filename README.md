@@ -46,7 +46,7 @@ Desenvolvedor **Node.js** formado em **Análise e Desenvolvimento de Sistemas** 
   <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=aws,azure,docker,git,github,bitbucket&perline=12" alt="Cloud & DevOps" /></a><img src="assets/icons/datadog.svg" alt="Datadog" />
 </p>
 <p align="center"><sub><b>Front-end & Mobile</b></sub><br>
-  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=react,nextjs,html,css,dart,flutter&perline=12" alt="Front-end & Mobile" /></a>
+  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=react,html,css,dart,flutter&perline=12" alt="Front-end & Mobile" /></a>
 </p>
 <p align="center"><sub><b>Ferramentas</b></sub><br>
   <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=postman,vscode,phpstorm,npm,md,obsidian,notion,figma,discord&perline=12" alt="Ferramentas" /></a>
